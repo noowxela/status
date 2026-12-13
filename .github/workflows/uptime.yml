@@ -14,6 +14,7 @@
 # * More by Anand Chowdhary: https://anandchowdhary.com
 
 
+# Schedule re-registered 2026-12-13 (scheduled runs stalled after GH_PAT renewal)
 name: Uptime CI
 on:
   schedule:
