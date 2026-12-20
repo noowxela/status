@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 1869,
     "timeDay": 2182,
-    "timeWeek": 2188,
+    "timeWeek": 2223,
     "timeMonth": 2144,
     "timeYear": 1869,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 165,
     "timeDay": 216,
-    "timeWeek": 136,
+    "timeWeek": 147,
     "timeMonth": 174,
     "timeYear": 165,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 191,
     "timeDay": 161,
-    "timeWeek": 143,
+    "timeWeek": 145,
     "timeMonth": 181,
     "timeYear": 191,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 234,
     "timeDay": 197,
-    "timeWeek": 227,
+    "timeWeek": 236,
     "timeMonth": 249,
     "timeYear": 234,
     "dailyMinutesDown": {}
@@ -76,23 +76,23 @@
     "url": "https://toolbox-api-bdzu.onrender.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/toolbox-api-bdzu.onrender.com.ico",
     "slug": "toolbox-api",
-    "status": "down",
-    "uptime": "96.92%",
-    "uptimeDay": "66.16%",
-    "uptimeWeek": "90.02%",
-    "uptimeMonth": "97.70%",
-    "uptimeYear": "96.92%",
-    "time": 26627,
-    "timeDay": 10780,
-    "timeWeek": 16738,
-    "timeMonth": 23399,
-    "timeYear": 26627,
+    "status": "up",
+    "uptime": "96.42%",
+    "uptimeDay": "46.07%",
+    "uptimeWeek": "86.21%",
+    "uptimeMonth": "96.83%",
+    "uptimeYear": "96.42%",
+    "time": 26634,
+    "timeDay": 16159,
+    "timeWeek": 16317,
+    "timeMonth": 23553,
+    "timeYear": 26634,
     "dailyMinutesDown": {
       "2026-11-08": 1269,
       "2026-12-14": 298,
       "2026-12-18": 220,
       "2026-12-19": 446,
-      "2026-12-20": 41
+      "2026-12-20": 425
     }
   },
   {
@@ -108,7 +108,7 @@
     "uptimeYear": "100.00%",
     "time": 150,
     "timeDay": 136,
-    "timeWeek": 130,
+    "timeWeek": 138,
     "timeMonth": 159,
     "timeYear": 150,
     "dailyMinutesDown": {}
@@ -126,7 +126,7 @@
     "uptimeYear": "100.00%",
     "time": 119,
     "timeDay": 103,
-    "timeWeek": 100,
+    "timeWeek": 106,
     "timeMonth": 123,
     "timeYear": 119,
     "dailyMinutesDown": {}
@@ -144,7 +144,7 @@
     "uptimeYear": "100.00%",
     "time": 123,
     "timeDay": 109,
-    "timeWeek": 118,
+    "timeWeek": 116,
     "timeMonth": 119,
     "timeYear": 123,
     "dailyMinutesDown": {}
@@ -162,7 +162,7 @@
     "uptimeYear": "100.00%",
     "time": 146,
     "timeDay": 119,
-    "timeWeek": 119,
+    "timeWeek": 128,
     "timeMonth": 159,
     "timeYear": 146,
     "dailyMinutesDown": {}
@@ -180,7 +180,7 @@
     "uptimeYear": "100.00%",
     "time": 139,
     "timeDay": 219,
-    "timeWeek": 170,
+    "timeWeek": 184,
     "timeMonth": 146,
     "timeYear": 139,
     "dailyMinutesDown": {}
@@ -198,7 +198,7 @@
     "uptimeYear": "100.00%",
     "time": 128,
     "timeDay": 245,
-    "timeWeek": 132,
+    "timeWeek": 137,
     "timeMonth": 156,
     "timeYear": 128,
     "dailyMinutesDown": {}
@@ -216,7 +216,7 @@
     "uptimeYear": "100.00%",
     "time": 116,
     "timeDay": 113,
-    "timeWeek": 112,
+    "timeWeek": 120,
     "timeMonth": 123,
     "timeYear": 116,
     "dailyMinutesDown": {}
@@ -234,7 +234,7 @@
     "uptimeYear": "100.00%",
     "time": 123,
     "timeDay": 125,
-    "timeWeek": 106,
+    "timeWeek": 112,
     "timeMonth": 129,
     "timeYear": 123,
     "dailyMinutesDown": {}
@@ -252,7 +252,7 @@
     "uptimeYear": "100.00%",
     "time": 128,
     "timeDay": 114,
-    "timeWeek": 133,
+    "timeWeek": 144,
     "timeMonth": 151,
     "timeYear": 128,
     "dailyMinutesDown": {}
@@ -270,7 +270,7 @@
     "uptimeYear": "100.00%",
     "time": 123,
     "timeDay": 93,
-    "timeWeek": 100,
+    "timeWeek": 107,
     "timeMonth": 101,
     "timeYear": 123,
     "dailyMinutesDown": {}
@@ -288,7 +288,7 @@
     "uptimeYear": "100.00%",
     "time": 102,
     "timeDay": 98,
-    "timeWeek": 89,
+    "timeWeek": 95,
     "timeMonth": 111,
     "timeYear": 102,
     "dailyMinutesDown": {}
