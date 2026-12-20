@@ -1,7 +1,7 @@
 url: https://toolbox-api-bdzu.onrender.com/health
-status: up
-code: 200
-responseTime: 26859
-lastUpdated: 2026-12-20T02:12:13.838Z
+status: down
+code: 429
+responseTime: 49
+lastUpdated: 2026-12-20T08:15:38.424Z
 startTime: 2026-10-30T00:13:28.714Z
 generator: Upptime <https://github.com/upptime/upptime>
