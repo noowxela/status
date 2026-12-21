@@ -20,9 +20,14 @@ sites:
   # --- Render APIs (free plan: spins down after ~15 min idle, cold start 30-60s+) ---
   - name: Toolbox API
     url: https://toolbox-api-bdzu.onrender.com/health
+    # Render free-tier hibernation returns edge HTTP 429 (x-render-routing:
+    # hibernate-rate-limited) until the container wakes. Upptime v1.46.5 treats
+    # listed codes as up; 5xx and HTTP 0 stay down. requestTimeout is seconds.
     expectedStatusCodes:
       - 200
-    maxResponseTime: 60000
+      - 429
+    maxResponseTime: 90000
+    requestTimeout: 90
 
   # --- GitHub Pages ---
   - name: Portfolio
