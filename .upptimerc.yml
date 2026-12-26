@@ -52,6 +52,16 @@ sites:
     url: https://noowxela.github.io/glb-viewer/
   - name: UI Component Library
     url: https://noowxela.github.io/ui-component-library/
+  - name: Wuxing Map
+    url: https://noowxela.github.io/wuxing-map/
+  - name: Malaysia Energy Map
+    url: https://noowxela.github.io/malaysia-energy-map/
+  - name: Malaysia Roads
+    url: https://noowxela.github.io/malaysia-roads/
+  - name: Malaysia Miniature
+    url: https://noowxela.github.io/malaysia-miniature/
+  - name: Malaysia 3D Map
+    url: https://noowxela.github.io/malaysia-3d-map/
 
 status-website:
   baseUrl: /status
