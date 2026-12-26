@@ -1,0 +1,23 @@
+{
+  "app": "status",
+  "defaultPort": 4715,
+  "cwd": ".",
+  "build": [
+    "bash",
+    ".cursor/skills/verify-status/scripts/build-local.sh"
+  ],
+  "serve": [
+    "python3",
+    "-m",
+    "http.server",
+    "{port}",
+    "--bind",
+    "127.0.0.1",
+    "--directory",
+    "_site"
+  ],
+  "basePath": "/",
+  "readyPath": "/",
+  "readyIncludes": "Service Status",
+  "env": {}
+}

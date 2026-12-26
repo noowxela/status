@@ -1,0 +1,4 @@
+{
+  "secrets": true,
+  "custom": "scripts/check-repo.custom.mjs"
+}
