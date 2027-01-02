@@ -62,6 +62,10 @@ sites:
     url: https://noowxela.github.io/malaysia-miniature/
   - name: Malaysia 3D Map
     url: https://noowxela.github.io/malaysia-3d-map/
+  - name: Neon Arena
+    url: https://noowxela.github.io/neon-games/
+  - name: Baa Huat
+    url: https://noowxela.github.io/baa-huat/
 
 status-website:
   baseUrl: /status
